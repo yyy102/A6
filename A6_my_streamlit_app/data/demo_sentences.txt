@@ -1,0 +1,4 @@
+The cat sat on the mat.
+Language models can generalize from repeated patterns.
+Colorless green ideas sleep furiously.
+A transformer can model long-range dependencies in text.

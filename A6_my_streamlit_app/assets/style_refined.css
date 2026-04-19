@@ -1,0 +1,33 @@
+/*
+  Keep only the requested incremental fixes:
+  1. darker option text
+  2. sample button placement stays in page code
+*/
+
+.stSelectbox *,
+.stRadio *,
+.stNumberInput *,
+.stTextInput *,
+.stTextArea * {
+  color: var(--black) !important;
+}
+
+.stRadio label,
+.stRadio label p,
+.stRadio label span {
+  color: var(--black) !important;
+}
+
+.stSelectbox option,
+[role="option"],
+[role="option"] *,
+[data-baseweb="menu"] *,
+[data-baseweb="select"] * {
+  color: var(--black) !important;
+}
+
+select,
+option {
+  color: var(--black) !important;
+  background: var(--white) !important;
+}

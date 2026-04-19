@@ -1,0 +1,6 @@
+Language models estimate the probability of word sequences from data.
+Statistical models rely on local counts and simple smoothing strategies.
+Recurrent neural networks learn patterns through repeated sequence training.
+Pretrained transformers provide rich contextual reasoning and fluent continuation.
+Perplexity helps us compare how surprised a model is by different sentences.
+This platform is designed for teaching demonstrations, interactive experiments, and model comparison.
